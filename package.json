@@ -63,7 +63,7 @@
 		"wrangler": "^4.166.0"
 	},
 	"dependencies": {
-		"onedollarstats": "^0.0.26"
+		"onedollarstats": "^0.0.27"
 	},
 	"packageManager": "pnpm@12.21.0",
 	"imports": {

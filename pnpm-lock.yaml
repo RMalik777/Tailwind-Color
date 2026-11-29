@@ -202,8 +202,8 @@ importers:
   .:
     dependencies:
       onedollarstats:
-        specifier: ^0.0.26
-        version: 0.0.26
+        specifier: ^0.0.27
+        version: 0.0.27
     devDependencies:
       '@codspeed/vitest-plugin':
         specifier: ^6.1.1
@@ -1955,8 +1955,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  onedollarstats@0.0.26:
-    resolution: {integrity: sha512-fnPvu+ppfUTVq9EoFtqf8iAmsiznA2MBVQZyPqakCi1JEm1MCusd00Yz8lRI6VKfDsjEP87PFGNc9hs5Rm52RQ==}
+  onedollarstats@0.0.27:
+    resolution: {integrity: sha512-4Ji7F5quLzhBhmZWY43n0xdpAdtFke9+Jj2dMkQTWoemzCNXBTSv3t+WldcTuXcc7oGAvuKV6nLWcW8gn2OtQg==}
     peerDependencies:
       expo-router: '>=3.0.0'
       react: '>=18.0.0'
@@ -3930,7 +3930,7 @@ snapshots:
 
   obug@3.0.0: {}
 
-  onedollarstats@0.0.26: {}
+  onedollarstats@0.0.27: {}
 
   optionator@0.9.4:
     dependencies:
