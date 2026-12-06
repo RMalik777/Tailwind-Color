@@ -50,7 +50,7 @@
 		"shadcn-svelte": "^1.8.2",
 		"simple-icons": "^16.39.0",
 		"svelte": "^5.59.2",
-		"svelte-check": "^4.7.8",
+		"svelte-check": "^4.7.9",
 		"svelte-sonner": "^1.2.3",
 		"tailwind-merge": "^3.7.1",
 		"tailwind-variants": "^3.3.1",
