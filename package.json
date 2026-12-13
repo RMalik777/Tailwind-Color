@@ -39,7 +39,7 @@
 		"colorparsley": "^0.1.8",
 		"culori": "^4.0.2",
 		"eslint": "^10.16.0",
-		"eslint-config-prettier": "^10.1.9",
+		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-svelte": "^3.24.1",
 		"globals": "^17.15.0",
 		"mode-watcher": "^1.1.0",
