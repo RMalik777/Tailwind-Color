@@ -23,7 +23,7 @@
 		"@fontsource-variable/jetbrains-mono": "^6.0.2",
 		"@internationalized/date": "^3.12.4",
 		"@lucide/svelte": "^1.97.0",
-		"@sveltejs/adapter-cloudflare": "^9.1.0",
+		"@sveltejs/adapter-cloudflare": "^10.1.0",
 		"@sveltejs/enhanced-img": "^1.0.2",
 		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/load-config": "^0.2.4",
